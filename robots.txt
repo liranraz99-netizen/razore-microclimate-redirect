@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://microclimate.co.il/sitemap.xml
