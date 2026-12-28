@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src https://formsubmit.co; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ניתוח זרימות אוויר CFD: מה עוד אפשר לבדוק מעבר לרוחות להולכי רגל | מיקרו אקלים</title>
+<meta name="description" content="סימולציית CFD משמשת לבדיקת רוחות סביב מגדלים, אבל אפשר להשתמש בה גם לאוורור טבעי, לפליטות ממערכות, לחצרות פנימיות ולחניונים. מה אפשר לבדוק ומה חשוב לדעת.">
+
+<link rel="canonical" href="https://microclimate.co.il/articles/cfd-air-flow-analysis.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="he_IL"><meta property="og:site_name" content="מיקרו־אקלים | קבוצת רזאור · ויטל הררי">
+<meta property="og:title" content="ניתוח זרימות אוויר CFD: מה עוד אפשר לבדוק מעבר לרוחות להולכי רגל | מיקרו אקלים"><meta property="og:description" content="סימולציית CFD משמשת לבדיקת רוחות סביב מגדלים, אבל אפשר להשתמש בה גם לאוורור טבעי, לפליטות ממערכות, לחצרות פנימיות ולחניונים. מה אפשר לבדוק ומה חשוב לדעת."><meta property="og:url" content="https://microclimate.co.il/articles/cfd-air-flow-analysis.html">
+<meta name="theme-color" content="#17594A">
+<link rel="preload" href="../assets/fonts/heebo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+
+
+<link rel="icon" href="../favicon.ico" sizes="48x48"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../site.webmanifest">
+
+
+
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ניתוח זרימות אוויר CFD: מה עוד אפשר לבדוק מעבר לרוחות להולכי רגל", "description": "סימולציית CFD משמשת לבדיקת רוחות סביב מגדלים, אבל אפשר להשתמש בה גם לאוורור טבעי, לפליטות ממערכות, לחצרות פנימיות ולחניונים. מה אפשר לבדוק ומה חשוב לדעת.", "inLanguage": "he", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "mainEntityOfPage": "https://microclimate.co.il/articles/cfd-air-flow-analysis.html", "author": {"@type": "Person", "name": "ד״ר לירן רז", "url": "https://liranraz.co.il/"}, "publisher": {"@type": "Organization", "name": "רזאור הנדסה וייעוץ", "url": "https://microclimate.co.il/", "telephone": "+972-3-6022210"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "דף הבית", "item": "https://microclimate.co.il/"}, {"@type": "ListItem", "position": 2, "name": "ניתוח זרימות אוויר CFD", "item": "https://microclimate.co.il/articles/cfd-air-flow-analysis.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "האם סימולציית CFD נדרשת להיתר?", "acceptedAnswer": {"@type": "Answer", "text": "בבדיקת רוחות לבנייה גבוהה, ההנחיות מגדירות מתי נדרש מודל ממוחשב. השימושים האחרים שמתוארים כאן הם לרוב כלי תכנוני לבחירה בין חלופות, ולא דרישה של ההיתר."}}, {"@type": "Question", "name": "האם סימולציה מחליפה מדידה?", "acceptedAnswer": {"@type": "Answer", "text": "לא. סימולציה עונה על שאלות לפני שהבניין קיים. כשהבניין בנוי, מדידה בשטח היא הדרך לבדוק את המצב בפועל."}}, {"@type": "Question", "name": "כמה זמן לוקחת סימולציה כזו?", "acceptedAnswer": {"@type": "Answer", "text": "זה תלוי בגודל המודל ובמספר החלופות. כדאי להגדיר את השאלה ואת החלופות מראש, ולתאם את לוח הזמנים מול היועץ."}}, {"@type": "Question", "name": "האם סימולציה מחליפה מדידה בשטח?", "acceptedAnswer": {"@type": "Answer", "text": "לא בהכרח. סימולציה בוחנת תכנון שעוד לא נבנה ומשווה חלופות. מדידה בשטח מתארת מצב קיים. בחלק מהפרויקטים משתמשים בשתיהן."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן הראשי</a>
+<div class="groupbar" role="region" aria-label="פרטי הקבוצה"><div class="wrap"><span><strong>קבוצת רזאור · ויטל הררי</strong> – מיקרו־אקלים, רוחות והצללות</span><span>טלפון: <a href="tel:+97236022210"><bdi>03-6022210</bdi></a> · <a href="https://vital-harari.co.il/">לאתר ויטל הררי</a></span></div></div>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../"><img class="rz-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgY29sb3I9IiNCNDUzMDkiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjQjQ1MzA5Ii8+PHBhdGggZD0iTTI2IDQwVjE0YTYgNiAwIDAgMSAxMiAwdjI2IiBzdHJva2U9IiNmZmYiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGNpcmNsZSBjeD0iMzIiIGN5PSI0NSIgcj0iOSIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik00NCAxOGg4TTQ0IDI2aDYiIHN0cm9rZT0iI2ZmZiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4=" alt="לוגו מיקרו־אקלים" width="36" height="36"><span><b>מיקרו־אקלים</b><small>מרכז הידע של קבוצת רזאור · ויטל הררי</small></span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">תפריט</button>
+<nav id="mainnav" class="mainnav" aria-label="ניווט ראשי"><ul><li><a href="../what-is-microclimate.html">מה זה מיקרו־אקלים</a></li><li><a href="../when-required.html">מתי נדרש דוח</a></li><li><a href="../authorities/">דרישות לפי רשות</a></li><li class="has-sub"><button type="button" aria-expanded="false" aria-controls="sub3">נושאים</button><ul class="sub" id="sub3"><li><a href="../topics/wind.html">רוחות ונוחות הולכי רגל</a></li><li><a href="../topics/shading.html">הצללה ושעות שמש</a></li><li><a href="../topics/glare.html">סינוור והחזרי אור</a></li><li><a href="../topics/urban-heat.html">אי חום עירוני ונוחות תרמית</a></li><li><a href="../topics/light-pollution.html">זיהום אור ותאורה פולשנית</a></li></ul></li><li class="has-sub"><button type="button" aria-expanded="false" aria-controls="sub4">מרכז ידע<span class=sr-only> (העמוד הנוכחי בתפריט זה)</span></button><ul class="sub" id="sub4"><li><a href="../wind-study-required-checker.html">בודק: האם נדרשת סימולציית רוחות</a></li><li><a href="../how-to-prepare-report.html">איך מכינים דוח – שלב אחר שלב</a></li><li><a href="../methods.html">מתודולוגיות ושיטות מידול</a></li><li><a href="../sample-report.html">דוח לדוגמה</a></li><li><a href="../software.html">תוכנות חינמיות להדמיה</a></li><li><a href="../library.html">ספרייה מקצועית ומחקר</a></li><li><a href="../glossary.html">מילון מונחים</a></li><li><a href="../articles/">מאמרים</a></li></ul></li><li><a href="../faq.html">שאלות ותשובות</a></li><li><a href="../ask.html">שאלו את המומחה</a></li><li><a class="nav-cta" href="../contact.html">הצעת מחיר</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li></ul></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<section class="hero sm"><div class="wrap"><div><nav class="crumbs" aria-label="פירורי לחם"><ol><li><a href="../">בית</a></li><li><a href="../articles/">מאמרים</a></li><li aria-current="page">ניתוח זרימות אוויר CFD</li></ol></nav><span class="eyebrow">מאמרים</span><h1>ניתוח זרימות אוויר CFD: מה עוד אפשר לבדוק מעבר לרוחות להולכי רגל</h1><p class="lead">רוב האנשים מכירים CFD כמפות הצבעוניות של רוח סביב מגדל. אבל אותו כלי יודע לענות על שאלות נוספות: איך אוויר זורם בחצר פנימית, לאן הולכת פליטה מגנרטור, והאם חלל יתאוורר בלי מפוחים.</p><div class="cta-row"><a class="btn btn-primary" href="../contact.html">הצעת מחיר</a><a class="btn btn-ghost" href="../ask.html">שאלו את המומחה</a></div></div></div></section><section class="section"><div class="wrap content-grid"><article class="prose">
+<h2 id="what">מה זה CFD במשפט אחד</h2>
+<p>CFD, ראשי תיבות של Computational Fluid Dynamics, הוא חישוב ממוחשב של זרימת אוויר או נוזל. בונים מודל תלת־ממדי של הבניין והסביבה, מגדירים תנאי רוח, והתוכנה מחשבת את המהירות והכיוון של האוויר בכל נקודה. בתכנון בישראל השימוש הנפוץ הוא בדיקת רוחות להולכי רגל סביב בנייה גבוהה, לפי <a href="https://www.gov.il/BlobFolder/policy/wind/en/green_building_wind-model.pdf" rel="noopener">ההנחיות לבדיקת רוחות במודל ממוחשב</a> שמפורסמות ב<a href="https://www.gov.il/he/pages/wind" rel="noopener">עמוד הרוחות של המשרד להגנת הסביבה</a>.</p>
+<p>אבל עקרונות הפיזיקה זהים גם בקנה מידה אחר. אותו כלי יכול לענות על שאלות בתוך הבניין ובסביבתו הקרובה.</p>
+<h2 id="natural">אוורור טבעי</h2>
+<p>שאלה נפוצה בתכנון מבני ציבור, בתי ספר ומשרדים היא האם חלל יתאוורר באופן טבעי, דרך חלונות או פתחים, בלי מערכת מכנית. סימולציה יכולה להראות את דפוס הזרימה בחלל: האם האוויר עובר מצד לצד, האם יש אזורים שבהם הוא עומד, ואיך משפיע מיקום הפתחים.</p>
+<p>השימוש הזה דורש הגדרות זהירות. אוורור טבעי תלוי ברוח, שמשתנה כל הזמן, ובהפרשי טמפרטורה. לכן התוצאה היא לא מספר אחד, אלא השוואה בין חלופות תכנון בתנאים מייצגים. זה מספיק כדי לבחור בין שתי חלופות של פתחים, אבל לא כדי להבטיח ביצוע בכל יום בשנה.</p>
+<h2 id="exhaust">פליטות ממערכות</h2>
+<p>גנרטורים, ארובות של מטבחים, פליטה מחניונים ומערכות על הגג מוציאים אוויר חם או מזוהם. השאלה היא לאן הוא הולך. סימולציה יכולה להראות אם הפליטה חוזרת לכיוון פתחי יניקה של מערכות המיזוג, לחלונות של דירות שכנות או למרפסות. המשרד להגנת הסביבה פרסם <a href="https://www.gov.il/BlobFolder/policy/odor_hazard/he/air_quality_odor.pdf" rel="noopener">הנחיות לטיפול במפגעי ריח</a>, וסימולציה עוזרת לבחור מיקום וגובה של נקודות פליטה כבר בתכנון.</p>
+<p>חשוב להבדיל: סימולציית זרימה מראה את הכיוון והפיזור של האוויר. היא לא מחליפה חישוב פיזור מזהמים לפי השיטות שהרגולטור דורש, כשיש דרישה כזו. היא כלי תכנוני משלים.</p>
+<h2 id="courtyards">חצרות פנימיות ופירים</h2>
+<p>בחצר פנימית או בפיר אוורור, האוויר מתנהג אחרת מאשר ברחוב פתוח. לעיתים הוא כמעט עומד, ולעיתים נוצרות מערבולות. סימולציה יכולה לבדוק את הנוחות בחצר, את היכולת שלה לאוורר את הדירות שפונות אליה, ואת ההשפעה של פתיחה צרה לרחוב. בבנייה עירונית צפופה, שבה חצרות פנימיות חוזרות לתכנון, זה כלי שימושי.</p>
+<h2 id="parking">חניונים ושטחים תת־קרקעיים</h2>
+<p>בחניון תת־קרקעי, שאלת האוורור נוגעת לאיכות האוויר ולבטיחות. מתכנני המערכות משתמשים בסימולציה כדי לבדוק שהמפוחים מכסים את כל החניון ושאין אזורים מתים. מבחינת המיקרו־אקלים, השאלה המעניינת היא איפה יוצא האוויר מהחניון לרחוב, והאם הוא מגיע לאזורי ישיבה, לכניסות או לחלונות.</p>
+<h2 id="heat">חום ונוחות תרמית</h2>
+<p>כשמוסיפים לחישוב גם טמפרטורה וקרינת שמש, אפשר להעריך את הנוחות התרמית במרחב הפתוח: איפה חם יותר, איפה צל ורוח משפרים את התחושה. זה רלוונטי לכיכרות, לחצרות בתי ספר ולמדרכות. <a href="https://www.gov.il/BlobFolder/generalpage/urban-heat-planning-guide/he/urban-heat-planning-guide-2024.pdf" rel="noopener">המדריך הממשלתי לתכנון עירוני מותאם חום</a> מדגיש את החשיבות של צל ואוורור במרחב הציבורי, וסימולציה עוזרת לבדוק חלופות.</p>
+<h2 id="process">איך נראה תהליך העבודה</h2>
+<ol>
+<li><strong>הגדרת השאלה:</strong> פגישה עם האדריכל או המתכנן כדי להגדיר מה בודקים ולמה.</li>
+<li><strong>איסוף נתונים:</strong> תוכניות, חתכים, מיקום מערכות ופתחים, ונתוני רוח מתאימים לאתר.</li>
+<li><strong>בניית המודל:</strong> מודל תלת־ממדי של הבניין והסביבה הרלוונטית, ברמת פירוט שמתאימה לשאלה.</li>
+<li><strong>הרצה ובדיקה:</strong> הרצת התרחישים, ובדיקה שהתוצאות סבירות ויציבות.</li>
+<li><strong>השוואת חלופות:</strong> הרצה של חלופה אחת או יותר, לפי ההצעות של צוות התכנון.</li>
+<li><strong>דוח והמלצות:</strong> מסמך שמסביר את התוצאות בשפה פשוטה, עם המלצות תכנון.</li>
+</ol>
+<h2 id="team">מי משתמש בתוצאות</h2>
+<p>התוצאות של סימולציית זרימה משרתות כמה אנשי מקצוע. האדריכל משתמש בהן כדי להחליט על פתחים, על מיקום חצרות ועל צורת הבניין. יועץ המיזוג משתמש בהן כדי למקם פתחי יניקה ופליטה. יועץ האקוסטיקה והריח יכולים להיעזר בהן כשהם בוחנים מיקום של מערכות על הגג. לכן כדאי לשתף את כל היועצים הרלוונטיים כבר בשלב הגדרת השאלה, כך שהסימולציה אחת תענה על כמה צרכים ולא תצטרך לחזור על עצמה.</p>
+<h2 id="limits">מה חשוב לדעת לפני שמזמינים</h2>
+<ul class="check">
+<li><strong>מטרה ברורה:</strong> לפני שמתחילים, צריך להגדיר מה השאלה. "לבדוק את האוויר" זו לא שאלה. "האם הפליטה מהגנרטור מגיעה לחלונות בקומה השלישית" היא שאלה.</li>
+<li><strong>נתוני קלט:</strong> נתוני רוח מתחנה מטאורולוגית מתאימה, גיאומטריה מעודכנת, ותנאי שפה מוגדרים.</li>
+<li><strong>השוואה בין חלופות:</strong> הערך הגדול של הסימולציה הוא בהשוואה, לא במספר מוחלט.</li>
+<li><strong>שקיפות:</strong> הדוח צריך לפרט את ההנחות, את גודל הרשת החישובית ואת מגבלות המודל.</li>
+<li><strong>המלצות:</strong> מפות בלי המלצות לא עוזרות לאדריכל. הדוח צריך לתרגם את התוצאות לשינויים בתכנון.</li>
+</ul>
+<h2 id="summary">סיכום</h2>
+<p>סימולציית זרימה היא כלי שעוזר לקבל החלטות תכנון, לא מטרה בפני עצמה. היא שימושית כשיש שאלה ברורה: איך הרוח תשפיע על הולכי רגל, איפה למקם פתחי פליטה, או האם חצר פנימית מאווררת. כדי שתהיה יעילה, צריך להגדיר את השאלה מראש, לספק נתונים מדויקים, ולהשוות חלופות. דוח טוב מסביר את התוצאות בשפה פשוטה ומציע פתרונות שהאדריכל יכול ליישם. כשמשלבים אותה בשלב מוקדם, אפשר לשנות את התכנון בלי עלויות גבוהות.</p>
+<h2 id="faq">שאלות נפוצות</h2>
+<details class="faq-item"><summary>האם סימולציית CFD נדרשת להיתר?</summary><p>בבדיקת רוחות לבנייה גבוהה, ההנחיות מגדירות מתי נדרש מודל ממוחשב. השימושים האחרים שמתוארים כאן הם לרוב כלי תכנוני לבחירה בין חלופות, ולא דרישה של ההיתר.</p></details>
+<details class="faq-item"><summary>האם סימולציה מחליפה מדידה?</summary><p>לא. סימולציה עונה על שאלות לפני שהבניין קיים. כשהבניין בנוי, מדידה בשטח היא הדרך לבדוק את המצב בפועל.</p></details>
+<details class="faq-item"><summary>כמה זמן לוקחת סימולציה כזו?</summary><p>זה תלוי בגודל המודל ובמספר החלופות. כדאי להגדיר את השאלה ואת החלופות מראש, ולתאם את לוח הזמנים מול היועץ.</p></details>
+<details class="faq-item"><summary>האם סימולציה מחליפה מדידה בשטח?</summary><p>לא בהכרח. סימולציה בוחנת תכנון שעוד לא נבנה ומשווה חלופות. מדידה בשטח מתארת מצב קיים. בחלק מהפרויקטים משתמשים בשתיהן.</p></details>
+
+<h2 id="next">יש לכם שאלה על זרימת אוויר בפרויקט?</h2>
+<p>אנחנו מבצעים סימולציות זרימה לרוחות, לאוורור ולפליטות, עם המלצות תכנון ברורות, בפיקוח ובקרה של ד״ר לירן רז. טלפון: <a href="tel:+97236022210" dir="ltr">03-6022210</a>, דוא״ל: <a href="mailto:info@razore.co.il">info@razore.co.il</a>.</p>
+</article><aside class="toc" aria-label="בעמוד זה"><h2>בעמוד זה</h2><ol><li><a href="#what">מה זה CFD במשפט אחד</a></li><li><a href="#natural">אוורור טבעי</a></li><li><a href="#exhaust">פליטות ממערכות</a></li><li><a href="#courtyards">חצרות פנימיות ופירים</a></li><li><a href="#parking">חניונים ושטחים תת־קרקעיים</a></li><li><a href="#heat">חום ונוחות תרמית</a></li><li><a href="#process">איך נראה תהליך העבודה</a></li><li><a href="#team">מי משתמש בתוצאות</a></li><li><a href="#limits">מה חשוב לדעת לפני שמזמינים</a></li><li><a href="#summary">סיכום</a></li><li><a href="#faq">שאלות נפוצות</a></li></ol><div class="cta-mini"><p class="fine">רוצים שנבדוק מה חל על הפרויקט שלכם?</p><a class="btn btn-primary" href="../contact.html">הצעת מחיר</a></div></aside></div></section><section class="section"><div class="wrap"><div class="cta-band"><div><h2>צריכים דוח מיקרו־אקלים לתוכנית או להיתר?</h2><p>שלחו פרטים בסיסיים על הפרויקט ונחזור אליכם עם הצעת מחיר במענה מהיר בימי העבודה. הליווי מול הרשויות מובל על ידי ד״ר לירן רז.</p></div><div class="cta-row"><a class="btn btn-light" href="../contact.html">לבקשת הצעת מחיר</a><a class="btn btn-ghost" href="tel:+97236022210">התקשרו: <bdi>03-6022210</bdi></a></div></div></div></section>
+<!--lseo:also--><aside class="lseo-also" aria-labelledby="also-0"><div class="wrap"><h2 id="also-0">פועלים גם בירושלים ובערים נוספות</h2><p>הפרויקט שלכם בעיר אחרת? יש לנו עמוד ייעודי לכל עיר, עם הוועדה המקומית, ההנחיות שפורסמו והנתונים הרלוונטיים.</p><ul class="lseo-chips"><li><a href="../areas/shade-jerusalem.html">הצללות וסינוור בירושלים</a></li><li><a href="../areas/shade-petah-tikva.html">הצללות וסינוור בפתח תקווה</a></li><li><a href="../areas/shade-ashdod.html">הצללות וסינוור באשדוד</a></li><li><a href="../areas/index.html">כל אזורי השירות</a></li></ul></div></aside><!--/lseo:also--></main>
+<footer class="site-footer"><div class="wrap"><div class="fgrid">
+<div><img src="../assets/brand/razore-logo-light.svg" width="209" height="62" alt="קבוצת רזאור – הנדסה וייעוץ" loading="lazy">
+<p>מרכז הידע של קבוצת רזאור · ויטל הררי למיקרו־אקלים: רוחות, הצללה, סינוור ואי חום עירוני. מהנדסים מומחים בפיקוח מומחים בעלי תואר דוקטור, וכל היועצים תחת קורת גג אחת.</p>
+<p>לשירותי הייעוץ המלאים של הקבוצה: <a href="https://vital-harari.co.il/">ויטל הררי – קבוצת רזאור</a></p></div>
+<div><h2>מדריכים</h2><ul>
+<li><a href="../when-required.html">מתי נדרש דוח מיקרו־אקלים</a></li>
+<li><a href="../wind-study-required-checker.html">בודק סימולציית רוחות</a></li>
+<li><a href="../authorities/">דרישות לפי רשות</a></li>
+<li><a href="../how-to-prepare-report.html">איך מכינים דוח</a></li>
+<li><a href="../software.html">תוכנות חינמיות</a></li>
+<li><a href="../faq.html">שאלות ותשובות</a></li></ul></div>
+<div><h2>מידע משפטי</h2><ul>
+<li><a href="../accessibility.html">הצהרת נגישות</a></li>
+<li><a href="../privacy.html">מדיניות פרטיות</a></li>
+<li><a href="../terms.html">תנאי שימוש</a></li></ul></div>
+<div><h2>יצירת קשר</h2><address class="addr">רזאור הנדסה וייעוץ בע״מ<br>ז׳בוטינסקי 61, ב.ס.ר סיטי, מגדל C, קומה 23, פתח תקווה<br>
+טלפון: <a href="tel:+97236022210"><bdi>03-6022210</bdi></a><br>
+דוא״ל: <a href="mailto:info@razore.co.il"><bdi>info@razore.co.il</bdi></a></address>
+<p><a href="../contact.html">לבקשת הצעת מחיר</a></p></div>
+</div><!--lseo:mega--><nav class="lseo-mega" aria-label="ניווט מורחב באתר"><div><h2>שירותים</h2><ul><li><a href="../topics/wind.html">סימולציית רוחות CFD</a></li><li><a href="../topics/shading.html">דוח הצללות</a></li><li><a href="../topics/glare.html">בדיקת סינוור</a></li><li><a href="../topics/urban-heat.html">אי חום ונוחות תרמית</a></li></ul></div><div><h2>דרישות ותקנים</h2><ul><li><a href="../when-required.html">מתי נדרש דוח</a></li><li><a href="../authorities/index.html">דרישות לפי רשות</a></li><li><a href="../articles/planning-appendix-2026.html">נספח מיקרו־אקלים 2026</a></li><li><a href="../articles/moep-wind-guidelines-2025.html">הנחיות הרוחות 2025</a></li></ul></div><div><h2>אזורי שירות</h2><ul><li><a href="../areas/index.html">כל הערים</a></li><li><a href="../areas/wind-tel-aviv-yafo.html">תל אביב־יפו</a></li><li><a href="../areas/wind-jerusalem.html">ירושלים</a></li><li><a href="../areas/shade-haifa.html">חיפה</a></li><li><a href="../areas/wind-netanya.html">נתניה</a></li><li><a href="../areas/shade-beer-sheva.html">באר שבע</a></li></ul></div><div><h2>אתרי הקבוצה</h2><ul><li><a href="https://vital-harari.co.il/">בנייה ירוקה ואנרגיה</a></li><li><a href="https://liranraz99-netizen.github.io/razore-noise/">אקוסטיקה ורעש</a></li><li><a href="https://liranraz99-netizen.github.io/razore-radiation/">קרינה</a></li><li><a href="https://stormwater-israel.com/">ניקוז ונגר</a></li><li><a href="https://getsafe.co.il/">סביבה ובטיחות – getsafe</a></li></ul></div></nav><!--/lseo:mega--><div class="fbottom"><p>© 2026 רזאור הנדסה וייעוץ בע״מ. כל הזכויות שמורות.</p><p>התוכן באתר הוא מידע מקצועי כללי ואינו תחליף לבדיקה פרטנית מול הרשות המוסמכת. עודכן לאחרונה: דצמבר 2026.</p></div></div></footer>
+<script src="../assets/main.js" defer></script>
+<aside class="lseo-fab" aria-label="יצירת קשר מהיר"><a class="lseo-fab-call" href="tel:+97236022210">התקשרו 03-6022210</a><a class="lseo-fab-lead" href="../index.html#lead-top">השאירו פרטים</a></aside>
+<script src="../assets/lseo-fab.js" defer></script><script src="../a11y-widget.js" defer data-statement="../accessibility.html"></script>
+</body>
+</html>
